@@ -1,0 +1,22 @@
+{
+  "name": "hmcts-test-automation-challenge",
+  "version": "1.0.0",
+  "description": "Name-blind Playwright test automation framework for login functionality.",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "serve:app": "node src/app/server.js",
+    "clean": "node scripts/clean.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.45.0",
+    "typescript": "^5.5.0",
+    "@types/node": "^20.14.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
